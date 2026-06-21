@@ -1,0 +1,3 @@
+name: bm25_top10
+retriever: bm25
+top_k: 10

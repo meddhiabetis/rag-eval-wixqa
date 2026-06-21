@@ -1,0 +1,10 @@
+datasets
+faiss-cpu
+numpy
+pandas
+pytest
+python-dotenv
+PyYAML
+rank-bm25
+sentence-transformers
+tqdm

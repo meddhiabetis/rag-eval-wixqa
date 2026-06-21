@@ -1,0 +1,7 @@
+experiment_name,retriever,top_k,num_questions,recall_at_1,recall_at_3,recall_at_5,recall_at_10,precision_at_5,hit_at_5,mrr,avg_latency_ms
+bm25_top10,bm25,10,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,7.58
+bm25_top5,bm25,5,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,5.93
+dense_top10,dense,10,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,80.92
+dense_top5,dense,5,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,54.1
+hybrid_top10,hybrid,10,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,125.33
+hybrid_top5,hybrid,5,1,1.0,1.0,1.0,1.0,0.2,1.0,1.0,56.58

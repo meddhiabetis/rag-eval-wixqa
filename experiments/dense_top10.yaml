@@ -1,0 +1,3 @@
+name: dense_top10
+retriever: dense
+top_k: 10

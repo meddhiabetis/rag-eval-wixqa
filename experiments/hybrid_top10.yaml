@@ -1,0 +1,5 @@
+name: hybrid_top10
+retriever: hybrid
+top_k: 10
+bm25_weight: 0.5
+dense_weight: 0.5
